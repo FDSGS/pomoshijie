@@ -5,7 +5,9 @@
 ## 最新版本 v0.1.2
 
 - 下载页：https://github.com/FDSGS/pomoshijie/releases/latest
-- 安装包：`破默世界-Setup-0.1.2.exe`
+- 安装包：`PomoShijie-Setup-0.1.2.exe`（52.5 MB）
+- 直接下载：https://github.com/FDSGS/pomoshijie/releases/download/v0.1.2/PomoShijie-Setup-0.1.2.exe
+- SHA256：`8b6c1db6ea77a8e8b6937604a4c35d46ca0a05562bc55c71ca5b7b370c3e1186`
 - 版本说明：[CHANGELOG.md](CHANGELOG.md)
 
 ## 安装说明
